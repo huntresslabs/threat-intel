@@ -1,0 +1,56 @@
+type,data,info
+description,huntress.com/blog/gta-vi-malware-1,Indicators from samples related to GTA VI malware (case 1)
+domain,afforabl3[.]com,
+domain,bugerror[.]info,
+domain,FYoHeOVSSSFwNwn[.]FYoHeOVSSSFwNwn,Nonexistent domain used for sandbox checking
+domain,keyw0rd[.]com,
+domain,warnoff5[.]info,
+domain,chalx[.]live,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+domain,fightwa[.]biz,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+domain,fforket[.]shop,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+domain,heaucts[.]click,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+domain,ventuxe[.]biz,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+domain,24hocst[.]help,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+domain,bl4ckyhills[.]com,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+domain,devpse[.]wiki,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+domain,voltolse[.]com,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+domain,tefhvibe[.]com,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+domain,lloomify.com,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+url,chalx[.]live:5902,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+url,hxxp://fightwa[.]biz:5902,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+url,hxxp://fforket[.]shop:2958,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+url,hxxp://heaucts[.]click:4529,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+url,hxxp://ventuxe[.]biz:6929,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+url,hxxp://24hocst[.]help:2538,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+url,hxxps://bl4ckyhills[.]com,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+url,hxxps://devpse[.]wiki,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+url,hxxps://voltolse[.]com,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+url,hxxps://tefhvibe[.]com,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+url,hxxps://lloomify[.]com,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+url,hxxps://bugerror[.]info,C2 domain tied to Etherium contract 0x999941b74F6bbc921D5174A5b29911562cd2D7CF
+url,hxxps://www.dropbox[.]com/scl/fi/i18s1ajfwpbbajqrr40q3/GTA6_PS5_X.rar,
+ip,68[.]183.70.160,
+port,3093,
+filename,BlueSkyLoader.exe,
+filename,Dangerous.au3,SHA-256: 95e2f6aa3ae6e3cd6e16539b481f067e63b7876c528c5825f80710c3b2f0ef41
+filename,EmulatorPS5_X_64bit.rar,SHA-256: ce6a32e8abfd7d005095f2f2083f8090adba8036a9bc290e23e8ac0459a03b9b
+filename,FortniteLoader.exe,
+filename,GTA6_PS5_X.rar,delivered from www.dropbox[.]com URL path · SHA-256: 0b1724edefbcbed4c33e4d739a8815bb4aaa4a3a9dbd9127007bc43555474c0c
+filename,installer.exe,
+filename,J.au3,SHA-256: 95e2f6aa3ae6e3cd6e16539b481f067e63b7876c528c5825f80710c3b2f0ef41
+filename,kyty.exe,
+filename,PS5-GTA-6-vX.Y.Z-win64.zip,
+filename,RunFromTheDogsRoblox-Setup.exe,
+filename,stage2.exe,SHA-256: 5b4211c3720dc5047b0d359924ae06c037d8f499f4a3dd277290a55930e26ecc
+filename,vim64.dll,SHA-256: e9aca52e2ea8df9516ebfc554176fae0f45b271eb2b0e09ae576cbace77d56cc
+file_path,%LOCALAPPDATA%\Ecopower Innovations\,
+file_path,C:\Emulators\PS5-GTA-6,
+file_path_name,%LOCALAPPDATA%\EcoPower Innovations\J.au3,
+file_path_name,%LOCALAPPDATA%\Temp\7ZipSfx.000\Dangerous.au3,
+sha256,0b1724edefbcbed4c33e4d739a8815bb4aaa4a3a9dbd9127007bc43555474c0c,filename: GTA6_PS5_X.rar
+sha256,5b4211c3720dc5047b0d359924ae06c037d8f499f4a3dd277290a55930e26ecc,filename: stage2.exe
+sha256,95e2f6aa3ae6e3cd6e16539b481f067e63b7876c528c5825f80710c3b2f0ef41,"filename: J.au3, Dangerous.au3"
+sha256,ce6a32e8abfd7d005095f2f2083f8090adba8036a9bc290e23e8ac0459a03b9b,filename: EmulatorPS5_X_64bit.rar
+sha256,e9aca52e2ea8df9516ebfc554176fae0f45b271eb2b0e09ae576cbace77d56cc,filename: vim64.dll
+user_agent,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36",Used during data exfiltration
+etherium_address,0x999941b74F6bbc921D5174A5b29911562cd2D7CF,ethereum-format address for smart wallet being used as a C2 relay
