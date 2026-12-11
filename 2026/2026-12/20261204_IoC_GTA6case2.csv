@@ -1,0 +1,27 @@
+type,data,info
+description,huntress.com/blog/gta-vi-malware-2,Indicators from samples related to GTA VI malware (case 2)
+domain,iniiniiniiniiniini.duckdns[.]org,
+domain,lavlavlavlavlavlav.duckdns[.]org,
+domain,moooooooooooops[.]cv,
+domain,mopsteam[.]cc,
+ip,192[.]162.199.167,
+port,406,
+port,408,
+registry_path,HKCU\Software\Microsoft\EventSystem,
+registry_path,HKCU\Software\WinRAR\Libs,
+filename,gta-stable-win64.zip,SHA-256: dcf285be919e7621c5ac0a8a8acf0380d65cbce34ddf0a345c21610367bff3a1
+filename,libcurl.dll,SHA-256: 586171ff2e021d64a58d0764fe1ec7b5a0677a1839d0b1319f679328c35b6857
+filename,PASS.2026.zip,SHA-256: 31568291dd5bd782667043f7438f44d7b9f1d1bd4b580971c84ef3183768ae0d
+file_path,%TEMP%\.%SuX,
+file_path_name,C:\ProgramData\Windows\Microsoft\RuntimeBroker.exe,
+sha256,05d9eb20548298c6663a3bf323a099325ad0312318983fa04dfc819cd0268bd8,
+sha256,31568291dd5bd782667043f7438f44d7b9f1d1bd4b580971c84ef3183768ae0d,filename: PASS.2026.zip
+sha256,586171ff2e021d64a58d0764fe1ec7b5a0677a1839d0b1319f679328c35b6857,filename: libcurl.dll
+sha256,68b2975a46d43d6351ec037cf31d77f0d0df530ac3d8854a2db5054dbd137a82,filename: Install.exe
+sha256,948e7a5c92e42b64c0ee6cbc83dd33eb026d19010422764093496f8cf2a851a1,
+sha256,d4d962763d643a2d2e1228cdd3740d6ba6b18d90ce0e0152fa7e406637753fd4,filename: RuntimeBroker.exe
+sha256,d6ae7051cc76c2174e65dccfa3c04d87a18bbb041cb34182e669512f5f8cb110,filename: gta6.exe
+sha256,dcf285be919e7621c5ac0a8a8acf0380d65cbce34ddf0a345c21610367bff3a1,filename: gta-stable-win64.zip
+md5,694a10f92efdb5ba9c32ad08fff67a41,
+md5,ed8e3ce678659cdefbf4193bc755be3f,
+password,2026,archive password for malware-containing zip file
