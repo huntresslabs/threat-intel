@@ -24,6 +24,7 @@ ip,194.36.178[.]241,C2 used by 65fd3e98119cdbbc9d47e6c521e35f3f382fadad31a3053bc
 ip,38.102.85[.]181,
 ip,45.39.198[.]18,
 ip,45.39.198[.]18,
+ip,45.86.68[.]64,802d0178d4577b71094561bf590cb682c0fb4fcb8d5797e6ad4c2ade4f23edb9
 ip_port,104.243.43.115:443,private pool for cryptominer
 ip_port,129.226.91[.]205:8081,
 ip_port,132.243.175[.]158:8008,
@@ -44,6 +45,7 @@ sha256,3759c83512fb5e5012177285393a5ddcc3b221ca426373da997d5dd7dc029adb,script t
 sha256,5ca0e85ccae777ee3e0ffcf3588bc7fe03229753f4e9e49331426ef7a28c1257,hosted on kaquanhao.oss-cn-hongkong.aliyuncs.com
 sha256,65fd3e98119cdbbc9d47e6c521e35f3f382fadad31a3053bc019bdbf57ad687a,nms_stage.exe
 sha256,7ae476e5512cfc5a1b8e43047ffd4e9d04b0e5d4ba80db5e1c0f3c99f655ebfe,
+sha256,802d0178d4577b71094561bf590cb682c0fb4fcb8d5797e6ad4c2ade4f23edb9,1.ps1 from 45.86.68[.]64
 sha256,904f2ba6d5a4d7d1987170f87d21b6d8c2cb32dc17bb2a3576e168ea2fd6dbb9,EfsRuntime.cs.gz
 sha256,90a17fd47fe1042cd86ae32fba8d9a5ccdef6162578d9c384fe534112700fb64,Invoke-ConPtyShell.ps1 from github/antonioCoco
 sha256,92e0ef107b8f1091b57d552075417d246cb2ece5abef48c85da58d63c4bb7bbd,"""x"" script (downloads nw.exe)"
