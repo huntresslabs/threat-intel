@@ -19,17 +19,19 @@ filename,netsvc.exe,
 filename,nm-helper.exe,
 filename,ROUTE.EXE,
 ip,129.226.91[.]205,
+ip,149.104.111[.]71,
+ip,194.36.178[.]241,C2 used by 65fd3e98119cdbbc9d47e6c521e35f3f382fadad31a3053bc019bdbf57ad687a
 ip,38.102.85[.]181,
 ip,45.39.198[.]18,
-ip,149.104.111[.]71,
 ip,45.39.198[.]18,
 ip_port,104.243.43.115:443,private pool for cryptominer
 ip_port,129.226.91[.]205:8081,
-ip_port,149.56.17[.]168:8384,
 ip_port,132.243.175[.]158:8008,
 ip_port,134.255.225[.]217:8082,
+ip_port,149.56.17[.]168:8384,
 ip_port,180.71.194[.]241:4999,
 ip_port,180.71.194[.]241:5999,
+ip_port,193.239.166[.]54:81,C2 used by 65fd3e98119cdbbc9d47e6c521e35f3f382fadad31a3053bc019bdbf57ad687a
 ip_port,38.242.137[.]130:7000,
 ip_port,59.96.60[.]100:6767,
 sha256,0d3f761873a729132988c52770e8aa379724e582bf37fc917c07e05bed1a7fa3,
@@ -40,6 +42,7 @@ sha256,30f1d6969e87afd2412be26dcd1bf2327345a76f718c40bddd5691f6123d28a2,
 sha256,3759c83512fb5e5012177285393a5ddcc3b221ca426373da997d5dd7dc029adb,"batch script ""f"""
 sha256,3759c83512fb5e5012177285393a5ddcc3b221ca426373da997d5dd7dc029adb,script to install netsrv miner and tesst.json config
 sha256,5ca0e85ccae777ee3e0ffcf3588bc7fe03229753f4e9e49331426ef7a28c1257,hosted on kaquanhao.oss-cn-hongkong.aliyuncs.com
+sha256,65fd3e98119cdbbc9d47e6c521e35f3f382fadad31a3053bc019bdbf57ad687a,nms_stage.exe
 sha256,7ae476e5512cfc5a1b8e43047ffd4e9d04b0e5d4ba80db5e1c0f3c99f655ebfe,
 sha256,904f2ba6d5a4d7d1987170f87d21b6d8c2cb32dc17bb2a3576e168ea2fd6dbb9,EfsRuntime.cs.gz
 sha256,90a17fd47fe1042cd86ae32fba8d9a5ccdef6162578d9c384fe534112700fb64,Invoke-ConPtyShell.ps1 from github/antonioCoco
@@ -50,24 +53,29 @@ sha256,9b37d451a5ff56a337a5398713326e98b07f70c672e3a1fd642dfc68a016d97b,agent-wi
 sha256,a07b4c8cb8c9703ea2a93e02f8e37c18b2c1ded8a01c35061abc8aafd6749636,
 sha256,a50d9954c0a50e5804065a8165b18571048160200249766bfa2f75d03c8cb6d0,svchost malware
 sha256,f004643fe2538eae4051661e0a567498d46c81c934bf0e0a8ea2ed454e39cc41,nw.exe
+url,ftp://194.36.178[.]241/upsupx3.txt,C2 used by 65fd3e98119cdbbc9d47e6c521e35f3f382fadad31a3053bc019bdbf57ad687a
+url,hxxp://132.243.175[.]158:8008/FinalNimAgent.exe,7ae476e5512cfc5a1b8e43047ffd4e9d04b0e5d4ba80db5e1c0f3c99f655ebfe
+url,hxxp://134.255.225[.]217:8082/get/IQUdpHFmpA/tesst.json,0d3f761873a729132988c52770e8aa379724e582bf37fc917c07e05bed1a7fa3
+url,hxxp://134.255.225[.]217:8082/get/uicaNWXeUJ/netsrv.exe,30f1d6969e87afd2412be26dcd1bf2327345a76f718c40bddd5691f6123d28a2
 url,hxxp://149.104.111[.]71/nw.exe,"URL embedded in ""x"""
-url,hxxp://149.56.17[.]168:8384/t/9bafd61523102b2ea0501f3a7b56f53a547aecbee3e5d180aaa85c265ae9aef5/Administrator_svc.ps1,1e2d3265e4b6eb47f79a5b0aa7c81e809aece78f302b328054dce44be4e11e96
+url,hxxp://149.104.111[.]71/x,92e0ef107b8f1091b57d552075417d246cb2ece5abef48c85da58d63c4bb7bbd
+url,hxxp://149.56.17[.]168:8384/t/9bafd61523102b2ea0501f3a7b56f53a547aecbee3e5d180aaa85c265ae9aef5/Administrator_svc.ps1,1e2d3265e4b6eb47f79a5b0aa7c81e809aece78f302b328054dce44be4e11e96A
 url,hxxp://149.56.17[.]168:8384/t/9bafd61523102b2ea0501f3a7b56f53a547aecbee3e5d180aaa85c265ae9aef5/EfsRuntime.cs.gz?v=904f2ba6d5a4d7d1,904f2ba6d5a4d7d1987170f87d21b6d8c2cb32dc17bb2a3576e168ea2fd6dbb9
 url,hxxp://149.56.17[.]168:8384/t/9bafd61523102b2ea0501f3a7b56f53a547aecbee3e5d180aaa85c265ae9aef5/recovery-stage.ps1,1a7e72ba208a6bf250530ff5b7796fda7aa23fb7db9ddcde0f894675b48529c0
 url,hxxp://149.56.17[.]168:8384/u/9bafd61523102b2ea0501f3a7b56f53a547aecbee3e5d180aaa85c265ae9aef5/Administrator_svc-result.json,
 url,hxxp://149.56.17[.]168:8384/u/9bafd61523102b2ea0501f3a7b56f53a547aecbee3e5d180aaa85c265ae9aef5/recovery-stage.err,
 url,hxxp://149.56.17[.]168:8384/u/9bafd61523102b2ea0501f3a7b56f53a547aecbee3e5d180aaa85c265ae9aef5/recovery-stage.ok,
-url,hxxps://un.info[.]np/users/app_protected_files/af8edbbd-f352-4266-b02d-8c58c5c2206b/profile/20261294730111.aspx,aspx webshell
-url,hxxp://132.243.175[.]158:8008/FinalNimAgent.exe,7ae476e5512cfc5a1b8e43047ffd4e9d04b0e5d4ba80db5e1c0f3c99f655ebfe
-url,hxxp://134.255.225[.]217:8082/get/IQUdpHFmpA/tesst.json,0d3f761873a729132988c52770e8aa379724e582bf37fc917c07e05bed1a7fa3
-url,hxxp://134.255.225[.]217:8082/get/uicaNWXeUJ/netsrv.exe,30f1d6969e87afd2412be26dcd1bf2327345a76f718c40bddd5691f6123d28a2
-url,hxxp://149.104.111[.]71/x,92e0ef107b8f1091b57d552075417d246cb2ece5abef48c85da58d63c4bb7bbd
 url,hxxp://180.71.194[.]241:4999/s,3759c83512fb5e5012177285393a5ddcc3b221ca426373da997d5dd7dc029adb
 url,hxxp://180.71.194[.]241:5999/s,
+url,hxxp://193.239.166[.]54:81/ip,C2 used by 65fd3e98119cdbbc9d47e6c521e35f3f382fadad31a3053bc019bdbf57ad687a
+url,hxxp://193.239.166[.]54:81/report,C2 used by 65fd3e98119cdbbc9d47e6c521e35f3f382fadad31a3053bc019bdbf57ad687a
+url,hxxp://193.239.166[.]54:81/report.php,C2 used by 65fd3e98119cdbbc9d47e6c521e35f3f382fadad31a3053bc019bdbf57ad687a
+url,hxxp://193.239.166[.]54:81/upsupx3.txt,C2 used by 65fd3e98119cdbbc9d47e6c521e35f3f382fadad31a3053bc019bdbf57ad687a
 url,hxxp://38.242.137[.]130:7000/get/J4I2BWp1pD/netsrv.exe,29034afdc04c9ba19b0c14c4f62ac3adecebd161366f4dcb511f170b47bc4faa
 url,hxxp://45.39.198[.]18/install.ps1,
 url,hxxp://59.96.60[.]100:6767/f,3759c83512fb5e5012177285393a5ddcc3b221ca426373da997d5dd7dc029adb
 url,hxxps://kaquanhao.oss-cn-hongkong.aliyuncs[.]com/svchost.exe,
 url,hxxps://pub-9156483da38d45109355f96a7ae12cc1.r2[.]dev/agent-windows.exe,
 url,hxxps://pub-9156483da38d45109355f96a7ae12cc1.r2[.]dev/agent-windows-stable,
+url,hxxps://un.info[.]np/users/app_protected_files/af8edbbd-f352-4266-b02d-8c58c5c2206b/profile/20261294730111.aspx,aspx webshell
 url,hxxps://un.info[.]np/users/app_protected_files/af8edbbd-f352-4266-b02d-8c58c5c2206b/profile/20261294730111.aspx,
