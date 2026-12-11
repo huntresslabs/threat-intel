@@ -1,0 +1,22 @@
+type,data,info
+description,huntress.com/blog/gta-vi-malware-3,Indicators from samples related to GTA VI malware (case 3)
+domain,public.blazingnode[.]com,
+domain,registry.grove-canvas[.]work,
+domain,shortgala[.]top,
+url,hxxps://api.telegra[.]ph/getPage/Outline-sketch-sketch-11-23,
+url,hxxps://api.telegra[.]ph/getPage/Outline-sketch-sketch-11-23?return_content=false,
+url,hxxps://registry.grove-canvas[.]work/health,
+filename,bufferutil.node,SHA-256: 4fd02cbdf9c53fdaa2adccd3eca3be05c848738ee3aa9d047abf9656d632b31d
+filename,InstaIler_by_DevLabs.zip,SHA-256: 21141c8d127d4d0a888b82870dbc60a163ea38762782b1c4d1ee69a2703a40e5
+filename,InstaIler.msi,SHA-256: de96d03c151cc5d70c026602e632a46b6be058a3f07769f2d9d678cd4fb8f5a0
+filename,validation.node,SHA-256: 866b214b0c5991bb16ac6ee75c684c216a4f4739a6353fa0eb73c2fe707272bd
+filename,w8hzp9rrug0345pvlqa224.js,
+filename,ynp618yznyv58u7xgk8xobwqt.js,
+file_path,%LOCALAPPDATA%\runtime-8.5.4611-win-x64\,
+file_path,C:\BVTBin,
+sha256,21141c8d127d4d0a888b82870dbc60a163ea38762782b1c4d1ee69a2703a40e5,filename: InstaIler_by_DevLabs.zip
+sha256,4fd02cbdf9c53fdaa2adccd3eca3be05c848738ee3aa9d047abf9656d632b31d,filename: bufferutil.node
+sha256,866b214b0c5991bb16ac6ee75c684c216a4f4739a6353fa0eb73c2fe707272bd,filename: validation.node
+sha256,b21edd3df81d23ebd9589ea245227fc5dee25c58d4c32e2e916bedba5d635645,
+sha256,de96d03c151cc5d70c026602e632a46b6be058a3f07769f2d9d678cd4fb8f5a0,filename: InstaIler.msi
+user_agent,Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:127.0) Gecko/20100101 Firefox/127.0,
